@@ -1,0 +1,12 @@
+{
+  "name": "uninook",
+  "version": "1.0.0",
+  "description": "UniNook — campus marketplace with meetup approval, wishlists, and price offers",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "users": [
+    {
+      "id": "u-admin",
+      "name": "Campus Admin",
+      "email": "admin@uninook.edu",
+      "role": "admin",
+      "hostel": "Student Affairs",
+      "phone": "Campus desk",
+      "salt": "f24c65cd8dacab765c4d2f30395e624b",
+      "hash": "bb397eb1c75f078f45384f59de4d71947cae39a0a814c271f8a4e7fcc5cf301b",
+      "branch": "Student Affairs",
+      "year": "",
+      "bio": ""
+    },
+    {
+      "id": "u-1",
+      "name": "Aisha Khan",
+      "email": "aisha@student.edu",
+      "role": "student",
+      "hostel": "Maple Hall",
+      "phone": "90000 11111",
+      "salt": "264c3123c8708a3f799d7b097c981085",
+      "hash": "5b18c1d70fe6750f2c20ede1cc717b6ddaabfddc9da8120521df3c98848054b8",
+      "branch": "",
+      "year": "",
+      "bio": ""
+    },
+    {
+      "id": "u-2",
+      "name": "Rohan Patel",
+      "email": "rohan@student.edu",
+      "role": "student",
+      "hostel": "Cedar Block",
+      "phone": "90000 22222",
+      "salt": "320572a38cb4976c3499e976eabfa7c5",
+      "hash": "d6362a5f692544e6ac018877c615e60a2fc45940403c86c6010ca0452a1fac49",
+      "branch": "",
+      "year": "",
+      "bio": ""
+    },
+    {
+      "id": "u-2a931b1f",
+      "name": "manoj",
+      "email": "manojm22031@gmailo.com",
+      "role": "student",
+      "hostel": "block",
+      "phone": "9731264626",
+      "salt": "f1087719d454248667fc2708f1fd9a0c",
+      "hash": "1f5531d757358e7892fe2e295f2f2e32ac56189767cdcf98e25682906e83f002",
+      "branch": "",
+      "year": "",
+      "bio": ""
+    },
+    {
+      "id": "u-c92e9155",
+      "name": "Manoj M",
+      "email": "manojmm0922@gmail.com",
+      "role": "student",
+      "hostel": "home",
+      "phone": "09731264626",
+      "salt": "6383e71adc37b81700af5971d43ad950",
+      "hash": "d6fccbd39028b36dfa3aa117cb411879f3614ae9d70e556b2468d805c111dd40",
+      "branch": "",
+      "year": "",
+      "bio": ""
+    },
+    {
+      "id": "u-63cbbb0b",
+      "name": "Manoj Kshatriya",
+      "email": "kshatriyamanoj20@gmail.com",
+      "role": "student",
+      "hostel": "home",
+      "phone": "09731264626",
+      "branch": "",
+      "year": "",
+      "bio": "",
+      "salt": "0952a42da183885e2d7954d6cd716bad",
+      "hash": "c90f7dbca117b7bacd78b481f611cadf15892edddde0cee2c656cd309b48717c"
+    }
+  ],
+  "listings": [
+    {
+      "id": "l-fe3cc6ef",
+      "sellerId": "u-1",
+      "title": "Scientific calculator",
+      "category": "Electronics",
+      "price": 400,
+      "condition": "Good",
+      "description": "Casio fx-991EX",
+      "preferredDate": "2026-12-20",
+      "preferredTime": "15:00",
+      "meetup": "Main gate",
+      "image": "",
+      "status": "approved",
+      "createdAt": 1797268771286,
+      "adminDate": "2026-12-20",
+      "adminTime": "15:30",
+      "adminNote": "ID required",
+      "course": "",
+      "negotiable": true,
+      "views": 0
+    },
+    {
+      "id": "l-1",
+      "sellerId": "u-1",
+      "title": "Linear Algebra, 4th edition",
+      "category": "Books",
+      "price": 350,
+      "condition": "Good",
+      "description": "Used one semester. Chapters 1–4 highlighted. No missing pages.",
+      "preferredDate": "2026-12-18",
+      "preferredTime": "16:30",
+      "meetup": "Library steps",
+      "image": "",
+      "status": "approved",
+      "adminDate": "2026-12-18",
+      "adminTime": "16:30",
+      "adminNote": "Approved. Bring college ID.",
+      "createdAt": 1797009547093,
+      "course": "",
+      "negotiable": true,
+      "views": 0
+    },
+    {
+      "id": "l-2",
+      "sellerId": "u-2",
+      "title": "Desk lamp and extension board",
+      "category": "Hostel",
+      "price": 500,
+      "condition": "Like new",
+      "description": "Warm light, 4-socket board. Selling because of hostel move-out.",
+      "preferredDate": "2026-12-16",
+      "preferredTime": "18:00",
+      "meetup": "Cedar Block lobby",
+      "image": "",
+      "status": "pending",
+      "createdAt": 1797239947093,
+      "course": "",
+      "negotiable": true,
+      "views": 0
+    }
+  ],
+  "interests": [],
+  "sessions": [
+    {
+      "token": "62a27cb7c0c332ebafe73b9255752af8dbc466f7c27ef4db",
+      "userId": "u-1",
+      "expires": 1797873571034
+    },
+    {
+      "token": "33e084e02ec0b7f2f2e2c85e1efb218381e96bec1d7e11d6",
+      "userId": "u-admin",
+      "expires": 1797873571277
+    },
+    {
+      "token": "550c494bdcd4c8fb2c84962428519355a0a6a206c5d9e34e",
+      "userId": "u-admin",
+      "expires": 1797873820308
+    },
+    {
+      "token": "a31a93565c3d9dafc2ce9a10d89f15f5082a2c283f6a00dc",
+      "userId": "u-63cbbb0b",
+      "expires": 1798002584697
+    }
+  ],
+  "saves": [],
+  "offers": [],
+  "notifications": [
+    {
+      "id": "n-07350277",
+      "userId": "u-admin",
+      "text": "Manoj Kshatriya joined UniNook.",
+      "kind": "user",
+      "read": false,
+      "createdAt": 1797397784697
+    }
+  ]
+}
